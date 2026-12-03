@@ -15,6 +15,6 @@ int main() {
 #include <stdio.h>
 int main()
 {
-    printf("Hello CodeQuotient!");
+    printf("Have a good day");
     return 0;
 }
