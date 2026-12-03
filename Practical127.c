@@ -37,9 +37,15 @@ int main()
     for(int row=0;row<size;row++){
         for(int col=0;col<size;col++){
             int d=row;
-            if(col<d) d=col;
-            if(size-1-row<d) d=size-1-row;
-            if(size-1-col<d) d=size-1-col;
+            if(col<d){
+                d=col;
+            }
+            if(size-1-row<d){
+                d=size-1-row;
+            }
+            if(size-1-col<d){
+                d=size-1-col;
+            }
             printf("%d",n-d);
             if(col<size-1){
                 printf(" ");
